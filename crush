@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♡ RATE MY CRUSH ♡ - He's guilty until proven innocent</title>
+
+    <!-- Google Fonts for retro 2000s Y2K MySpace look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,700&family=Fredoka:wght@600;700&family=Shrikhand&family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN for utility structure -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Colors & Utilities */
+        :root {
+            --hot-pink: #ff007f;
+            --deep-pink: #d40062;
+            --baby-pink: #ffb6c1;
+            --chrome-silver: #e0e0e0;
+            --aqua-blue: #00ffff;
+            --lime-green: #39ff14;
+            --y2k-yellow: #fff000;
+        }
+
+        /* SVG Synthetic Leopard Print Backgrounds */
+        .leopard-bg {
+            background-color: #e2a762;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%233a1801'%3E%3Cpath d='M12 10c-3 1-5 4-4 8 1 4 5 6 9 4s5-6 2-9-5-4-7-3zm2 3c1-1 3 0 3 2s-1 3-2 3-2-1-2-2 0-2 1-3z' fill='%239e4a0e'/%3E%3Cpath d='M10 12c-4 2-5 7-2 11 2 3 7 4 10 2 4-2 5-7 2-11-2-3-7-4-10-2zm3 2c2 0 4 2 3 4s-3 3-5 2-2-4 0-5 1-1 2-1z'/%3E%3Cpath d='M50 15c-5-2-10 1-11 6s2 10 7 11 10-1 11-6-2-10-7-11zm2 3c2 0 3 2 3 4s-2 4-4 3-3-2-2-4 1-3 3-3z' fill='%239e4a0e'/%3E%3Cpath d='M48 13c-6 1-10 6-9 12s6 10 12 9 10-6 9-12-6-10-12-9zm2 3c3 0 5 3 4 6s-4 5-7 4-5-4-4-7 4-3 7-3z'/%3E%3Cpath d='M25 45c-4 2-6 7-3 11s7 5 11 3 6-7 3-11-7-5-11-3zm2 3c2-1 4 1 4 3s-1 4-3 3-3-1-3-3 1-2 2-3z' fill='%239e4a0e'/%3E%3Cpath d='M23 43c-6 2-8 8-5 13s8 8 13 5 8-8 5-13-8-8-13-5zm3 3c3-1 6 1 5 4s-3 5-6 4-4-4-3-6 2-2 4-2z'/%3E%3Cpath d='M60 50c-4-3-10-2-12 3s1 10 6 12 10 2 12-3-1-10-6-12zm-1 3c2 1 3 3 2 5s-3 2-5 1-3-3-2-5 3-2 5-1z' fill='%239e4a0e'/%3E%3Cpath d='M58 48c-6-3-13-1-15 5s1 13 7 15 13 1 15-5-1-13-7-15zm-1 3c3 1 4 5 3 7s-5 4-7 2-4-5-3-7 5-3 7-2z'/%3E%3Cpath d='M5 65c0 4 3 8 7 8s8-3 8-7-3-8-7-8-8 3-8 7zm3 0c0-2 2-4 4-4s4 2 4 4-2 4-4 4-4-2-4-4z' fill='%239e4a0e'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .leopard-pink {
+            background-color: #ff66b2;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='%23800040'%3E%3Cpath d='M10 8c-3 1-4 4-3 7 1 3 4 4 7 3s4-4 3-7-4-4-7-3zm2 2c1 0 2 1 2 2s-1 2-2 2-2-1-2-2 1-2 2-2z' fill='%23ff007f'/%3E%3Cpath d='M35 30c-4 1-6 5-4 9s5 5 9 3 6-5 4-9-5-5-9-3zm2 2c2 0 3 2 2 4s-2 3-4 2-2-2-2-4 2-2 4-2z' fill='%23ff007f'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Body & Background */
+        body {
+            font-family: 'Comic Neue', cursive, sans-serif;
+            background-color: #111;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(255, 0, 127, 0.25) 0%, rgba(0, 0, 0, 0.9) 100%),
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 0, 0, 0.3) 2px, rgba(0, 0, 0, 0.3) 4px);
+            color: #ffffff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Y2K Glossy Bevel Buttons */
+        .glossy-btn {
+            background: linear-gradient(180deg, #ff99dd 0%, #ff007f 45%, #b30059 50%, #ff1493 100%);
+            border: 3px solid #ffffff;
+            box-shadow: 0 0 0 2px #000000, 5px 5px 0px #000000, inset 0 3px 6px rgba(255, 255, 255, 0.9), inset 0 -3px 6px rgba(0, 0, 0, 0.5);
+            border-radius: 9999px;
+            color: #ffffff;
+            font-family: 'Fredoka', cursive, sans-serif;
+            text-shadow: 2px 2px 0px #000, -1px -1px 0px #000, 1px -1px 0px #000, -1px 1px 0px #000;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.1s ease, filter 0.1s ease;
+            user-select: none;
+        }
+
+        .glossy-btn::after {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 8%;
+            width: 84%;
+            height: 40%;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.1) 100%);
+            border-radius: 999px;
+            pointer-events: none;
+        }
+
+        .glossy-btn:hover {
+            transform: scale(1.03) translate(-1px, -1px);
+            filter: brightness(1.1);
+        }
+
+        .glossy-btn:active {
+            transform: scale(0.97) translate(2px, 2px);
+            box-shadow: 0 0 0 2px #000000, 2px 2px 0px #000000;
+        }
+
+        /* Chrome Metallic Button Variant */
+        .chrome-btn {
+            background: linear-gradient(180deg, #ffffff 0%, #d6d6d6 45%, #888888 50%, #e8e8e8 100%);
+            border: 3px solid #ffffff;
+            box-shadow: 0 0 0 2px #000000, 4px 4px 0px #000000, inset 0 3px 4px rgba(255,255,255,1);
+            color: #000000;
+            font-family: 'Fredoka', cursive, sans-serif;
+            text-shadow: 1px 1px 0px #fff;
+        }
+
+        /* Lime Green / Y2K Accent Button */
+        .lime-btn {
+            background: linear-gradient(180deg, #a6ff80 0%, #39ff14 45%, #20a000 50%, #32cd32 100%);
+            border: 3px solid #ffffff;
+            box-shadow: 0 0 0 2px #000000, 4px 4px 0px #000000;
+            color: #000000;
+            text-shadow: 1px 1px 0px #ffffff;
+        }
+
+        /* Y2K Window & Border Frames */
+        .myspace-box {
+            background: #000000;
+            border: 4px solid #ff007f;
+            box-shadow: 6px 6px 0px #ff007f, 12px 12px 0px #000000;
+            position: relative;
+        }
+
+        .myspace-header {
+            background: linear-gradient(90deg, #ff007f, #ff66b2, #00ffff, #ff007f);
+            background-size: 300% 100%;
+            animation: gradientShift 6s ease infinite;
+            color: #ffffff;
+            font-family: 'Fredoka', sans-serif;
+            padding: 6px 12px;
+            border-bottom: 3px solid #000000;
+            text-shadow: 2px 2px 0px #000;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glitter Particle Effect Canvas Container */
+        #glitter-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 99;
+        }
+
+        /* Sparkling Rhinestone Border Effect */
+        .rhinestone-border {
+            border: 6px dashed #ffffff;
+            outline: 4px solid #ff007f;
+            box-shadow: 0 0 10px #ff007f, inset 0 0 10px #00ffff;
+        }
+
+        /* Bubbly Y2K Font Styling */
+        .y2k-title {
+            font-family: 'Shrikhand', cursive;
+            color: #ff007f;
+            text-shadow: 
+                3px 3px 0px #ffffff,
+                -3px -3px 0px #ffffff,
+                3px -3px 0px #ffffff,
+                -3px 3px 0px #ffffff,
+                6px 6px 0px #000000,
+                0 0 20px #ff007f;
+            letter-spacing: 2px;
+        }
+
+        .badge-sticker {
+            background: #fff000;
+            color: #000;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 10px;
+            padding: 4px 8px;
+            border: 2px solid #000;
+            box-shadow: 3px 3px 0px #000;
+            display: inline-block;
+            transform: rotate(-3deg);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #ff66b2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ff007f;
+            border: 2px solid #ffffff;
+        }
+
+        /* Fake Glitch / Blink */
+        .blink-text {
+            animation: blinker 1s cubic-bezier(0.5, 0, 1, 1) infinite alternate;
+        }
+        @keyframes blinker {
+            from { opacity: 1; }
+            to { opacity: 0.2; }
+        }
+
+        /* Toast notification */
+        #toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #000000;
+            border: 3px solid #39ff14;
+            color: #39ff14;
+            font-family: 'Fredoka', cursive;
+            padding: 12px 24px;
+            box-shadow: 5px 5px 0px #39ff14;
+            z-index: 9999;
+            transform: translateY(150%);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        #toast.show {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="p-2 md:p-6 relative">
+    <!-- Interactive Glitter Particle Canvas Overlay -->
+    <canvas id="glitter-canvas"></canvas>
+
+    <!-- Floating Y2K Background Decors -->
+    <div class="fixed top-4 left-4 opacity-30 pointer-events-none select-none text-4xl hidden lg:block">💋 💄 💅 📱</div>
+    <div class="fixed bottom-4 right-4 opacity-30 pointer-events-none select-none text-4xl hidden lg:block">👙 👠 👛 ⚡</div>
+
+    <!-- Main Outer Container -->
+    <div class="max-w-6xl mx-auto space-y-6 relative z-10">
+
+        <!-- TOP MARQUEE BANNER -->
+        <div class="myspace-box p-2 bg-black border-2 border-pink-500 overflow-hidden flex items-center">
+            <div class="bg-pink-600 text-black px-3 py-1 font-bold text-xs uppercase tracking-widest whitespace-nowrap border-r-2 border-black mr-2">
+                ALERT 💅
+            </div>
+            <marquee class="font-mono text-sm text-pink-300 font-bold" scrollamount="6">
+                ♡ WELCOME TO RATE MY CRUSH ♡ 100% CERTIFIED HATER ZONE ♡ NO BOYS ALLOWED ♡ BEST VIEWED AT 1024x768 ♡ SISTERHOOD APPROVED ♡ BRUTAL JUDGMENT ONLY ♡
+            </marquee>
+        </div>
+
+        <!-- MAIN SITE HEADER LOGO -->
+        <header class="myspace-box leopard-bg p-6 text-center relative overflow-hidden rounded-lg">
+            <!-- Glitter strip accent -->
+            <div class="absolute top-0 left-0 w-full h-3 bg-gradient-to-r from-pink-500 via-white to-cyan-400"></div>
+
+            <div class="relative z-10 my-2">
+                <span class="badge-sticker mb-2">★ EST. 2006 ★</span>
+                <h1 class="y2k-title text-5xl md:text-7xl leading-none transform -rotate-1">
+                    RATE MY CRUSH
+                </h1>
+                <p class="font-bold text-black text-lg md:text-2xl mt-2 bg-white/90 inline-block px-4 py-1 border-2 border-black rounded-full shadow-[3px_3px_0px_#000]">
+                    put his government name in. we'll judge him. 💋
+                </p>
+            </div>
+
+            <!-- Header Stickers & Clutter -->
+            <div class="absolute -top-2 -right-2 bg-pink-500 text-white font-bold p-2 text-xs border-2 border-black transform rotate-12 shadow-[3px_3px_0px_#000] hidden sm:block">
+                HOT GIRL APPROVED
+            </div>
+            <div class="absolute bottom-2 left-2 bg-cyan-300 text-black font-bold px-2 py-1 text-xs border-2 border-black transform -rotate-6 shadow-[2px_2px_0px_#000] hidden sm:block">
+                MUAAAH 💋
+            </div>
+        </header>
+
+        <!-- GRID LAYOUT: MYSPACE SIDEBAR + MAIN APP CONTENT -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+            <!-- LEFT SIDEBAR: MYSPACE PROFILE & MUSIC PLAYER -->
+            <aside class="lg:col-span-4 space-y-6">
+
+                <!-- PROFILE CARD -->
+                <div class="myspace-box p-4 bg-black">
+                    <div class="myspace-header flex justify-between items-center text-sm">
+                        <span>♡ CHERRY'S PAGE ♡</span>
+                        <span class="text-xs bg-black text-pink-300 px-1 border border-pink-400">v2.0</span>
+                    </div>
+
+                    <div class="p-4 space-y-4 text-center">
+                        <!-- Profile Pic Frame -->
+                        <div class="relative inline-block border-4 border-pink-500 bg-pink-200 p-1 shadow-[4px_4px_0px_#ff007f]">
+                            <!-- Cute Y2K Canvas Avatar -->
+                            <div class="w-36 h-36 bg-pink-300 flex flex-col items-center justify-center border-2 border-black relative overflow-hidden leopard-pink">
+                                <span class="text-6xl select-none">💅</span>
+                                <span class="bg-black text-white text-[10px] font-mono px-2 py-0.5 mt-1 border border-pink-400">CHERRY</span>
+                            </div>
+                            <div class="absolute -bottom-2 -right-2 bg-lime-400 text-black text-[10px] font-bold px-2 py-0.5 border border-black shadow-[2px_2px_0px_#000]">
+                                ● ONLINE
+                            </div>
+                        </div>
+
+                        <!-- Status Details -->
+                        <div class="text-left text-xs space-y-1 font-mono bg-zinc-900 p-3 border border-pink-500/50">
+                            <p><span class="text-pink-400 font-bold">Currently:</span> judging men's names</p>
+                            <p><span class="text-pink-400 font-bold">Mood:</span> glossed + annoyed 💄</p>
+                            <p><span class="text-pink-400 font-bold">Location:</span> 2006 Leopard Bedroom</p>
+                            <p><span class="text-pink-400 font-bold">Visitors:</span> <span class="text-yellow-300 font-bold tracking-widest">000420</span></p>
+                        </div>
+
+                        <!-- Sidebar Buttons -->
+                        <div class="grid grid-cols-2 gap-2 text-xs">
+                            <button onclick="playCuteSound(); alert('COULD NOT ADD: Cherry is busy glossing her lips ♡')" class="glossy-btn py-2">
+                                [ ADD ME ♡ ]
+                            </button>
+                            <button onclick="playCuteSound(); alert('HE HAS BEEN BLOCKED IN ALL 50 STATES!')" class="glossy-btn chrome-btn py-2">
+                                [ BLOCK HIM ]
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Y2K FAKE MP3 PLAYER -->
+                <div class="myspace-box p-3 bg-zinc-900 border-2 border-cyan-400">
+                    <div class="bg-cyan-400 text-black font-bold text-xs px-2 py-1 mb-2 flex justify-between items-center">
+                        <span>♫ Y2K JUKEBOX</span>
+                        <span class="text-[10px] uppercase">MP3 Player</span>
+                    </div>
+
+                    <div class="bg-black border border-cyan-300 p-2 text-center space-y-2">
+                        <div class="text-xs text-cyan-300 font-mono truncate animate-pulse" id="song-title">
+                            NOW PLAYING: HE'S A BITCH (REMIX).mp3
+                        </div>
+                        
+                        <!-- Visualizer Graphic -->
+                        <div class="flex justify-center items-end gap-1 h-8 bg-zinc-950 p-1 border border-zinc-800">
+                            <div class="w-2 bg-pink-500 h-full animate-bounce"></div>
+                            <div class="w-2 bg-cyan-400 h-2/3 animate-bounce" style="animation-delay: 0.1s"></div>
+                            <div class="w-2 bg-lime-400 h-4/5 animate-bounce" style="animation-delay: 0.2s"></div>
+                            <div class="w-2 bg-yellow-400 h-1/2 animate-bounce" style="animation-delay: 0.3s"></div>
+                            <div class="w-2 bg-pink-500 h-full animate-bounce" style="animation-delay: 0.15s"></div>
+                        </div>
+
+                        <!-- Player Controls -->
+                        <div class="flex justify-center items-center gap-2 pt-1">
+                            <button onclick="toggleMusic()" id="play-btn" class="glossy-btn text-xs px-4 py-1">
+                                ▶ PLAY BEAT
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DECORATIVE BADGES & WARNINGS -->
+                <div class="myspace-box p-4 leopard-bg text-center space-y-2">
+                    <div class="bg-black text-pink-400 font-extrabold text-sm p-2 border-2 border-white shadow-[3px_3px_0px_#000]">
+                        ⚠️ BOYS BEWARE ⚠️
+                    </div>
+                    <p class="text-xs text-black font-bold bg-white/80 p-2 border border-black">
+                        This site is 100% certified girl math + pure hater energy. Side effects include blocking your crush instantly.
+                    </p>
+                </div>
+
+            </aside>
+
+            <!-- RIGHT / MAIN CONTENT AREA -->
+            <main class="lg:col-span-8 space-y-6">
+
+                <!-- MAIN INTERACTION WINDOW -->
+                <section class="myspace-box bg-black p-6 md:p-8">
+                    <div class="myspace-header flex justify-between items-center mb-6">
+                        <span class="text-base md:text-lg">♡ THE GUY JUDGER 3000 ♡</span>
+                        <span class="text-xs bg-black text-white px-2 py-0.5 border border-white">GIRLS ONLY</span>
+                    </div>
+
+                    <!-- INPUT FORM SECTION -->
+                    <div id="input-section" class="space-y-6">
+                        <div class="text-center space-y-2">
+                            <h2 class="text-3xl md:text-5xl font-black text-pink-500 tracking-wide y2k-title">
+                                WHAT'S HIS NAME?
+                            </h2>
+                            <p class="text-pink-300 italic text-sm md:text-base font-bold">
+                                "be honest. we can tell if you're lying."
+                            </p>
+                        </div>
+
+                        <!-- Name Input Field -->
+                        <div class="relative max-w-md mx-auto">
+                            <input 
+                                type="text" 
+                                id="crush-name-input" 
+                                placeholder="his government name..." 
+                                uppercase
+                                maxlength="25"
+                                class="w-full bg-zinc-900 text-pink-400 placeholder-pink-700 font-bold text-xl md:text-2xl px-6 py-4 border-4 border-pink-500 rounded-full focus:outline-none focus:border-cyan-400 focus:ring-4 focus:ring-pink-500/50 shadow-[ inset_0_4px_8px_rgba(0,0,0,0.8),0_4px_0px_#000] text-center uppercase tracking-widest"
+                                onkeypress="if(event.key === 'Enter') rateCrush()"
+                            />
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-2">
+                            <button onclick="rateCrush()" class="glossy-btn text-lg md:text-xl px-8 py-4 w-full sm:w-auto">
+                                💋 RATE HIM 💋
+                            </button>
+
+                            <button onclick="giveRandomMan()" class="glossy-btn chrome-btn text-base px-6 py-4 w-full sm:w-auto">
+                                🎲 GIVE ME A MAN
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- FAKE LOADING STATE (HIDDEN BY DEFAULT) -->
+                    <div id="loading-section" class="hidden py-12 text-center space-y-6">
+                        <div class="inline-block text-6xl animate-spin my-4">
+                            💄
+                        </div>
+                        <div class="space-y-2">
+                            <h3 id="loading-text" class="text-2xl md:text-3xl font-bold text-cyan-300 font-mono blink-text">
+                                checking the archives...
+                            </h3>
+                            <p class="text-pink-400 text-sm font-bold">
+                                hold on babe, asking the group chat...
+                            </p>
+                        </div>
+                        <!-- Progress Visualizer Bar -->
+                        <div class="w-64 h-6 bg-zinc-900 border-2 border-pink-500 mx-auto rounded-full p-1 overflow-hidden">
+                            <div id="loading-bar" class="h-full bg-gradient-to-r from-pink-500 via-cyan-400 to-lime-400 w-0 transition-all duration-1000"></div>
+                        </div>
+                    </div>
+
+                    <!-- RESULT DISPLAY SECTION (HIDDEN BY DEFAULT) -->
+                    <div id="result-section" class="hidden space-y-6 text-center py-4">
+                        <div class="bg-pink-950/40 border-4 border-pink-500 p-6 md:p-8 rounded-2xl relative overflow-hidden rhinestone-border">
+                            
+                            <p class="text-pink-300 font-bold tracking-widest text-sm uppercase">
+                                ♡ NAME VERDICT FOR ♡
+                            </p>
+
+                            <!-- GUY'S NAME -->
+                            <h2 id="result-name" class="text-4xl md:text-6xl font-black text-white y2k-title my-2 uppercase tracking-wider">
+                                KABIR
+                            </h2>
+
+                            <!-- MEANINGLESS PERCENTAGE -->
+                            <div id="result-percentage" class="text-6xl md:text-8xl font-black text-yellow-300 my-4 font-mono text-shadow-[4px_4px_0px_#ff007f]">
+                                94%
+                            </div>
+
+                            <!-- BITCHY ONE-LINE VERDICT -->
+                            <div class="bg-black/90 border-2 border-cyan-300 p-4 md:p-6 my-4 shadow-[4px_4px_0px_#000] rotate-[-1deg]">
+                                <h3 id="result-verdict" class="text-2xl md:text-4xl font-black text-pink-400 uppercase leading-tight tracking-wide">
+                                    RAW.
+                                </h3>
+                                <p id="result-subtext" class="text-lime-300 font-bold text-base md:text-xl mt-2 italic">
+                                    girl you knew what you were doing
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <!-- Result Action Buttons -->
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                            <button onclick="copyResult()" class="glossy-btn lime-btn text-base px-6 py-3 w-full sm:w-auto">
+                                📋 COPY THIS SHIT
+                            </button>
+                            <button onclick="resetApp()" class="glossy-btn text-base px-6 py-3 w-full sm:w-auto">
+                                🔄 RATE ANOTHER MAN
+                            </button>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- BOTTOM GUESTBOOK SECTION -->
+                <section class="myspace-box bg-zinc-950 p-6">
+                    <div class="myspace-header mb-4 flex justify-between items-center">
+                        <span>💬 THE GIRLS ARE TALKING... (GUESTBOOK)</span>
+                        <span class="text-xs">RECENT COMMENTS</span>
+                    </div>
+
+                    <!-- Comment Submission Form -->
+                    <form onsubmit="addGuestbookComment(event)" class="mb-6 space-y-3 bg-zinc-900 p-4 border border-pink-500/40">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                            <input 
+                                type="text" 
+                                id="gb-name" 
+                                placeholder="your nickname..." 
+                                required 
+                                maxlength="20"
+                                class="bg-black text-pink-300 border border-pink-500 p-2 text-xs font-bold focus:outline-none focus:border-cyan-400"
+                            />
+                            <input 
+                                type="text" 
+                                id="gb-comment" 
+                                placeholder="spill the tea..." 
+                                required 
+                                maxlength="100"
+                                class="sm:col-span-2 bg-black text-pink-300 border border-pink-500 p-2 text-xs font-bold focus:outline-none focus:border-cyan-400"
+                            />
+                        </div>
+                        <button type="submit" class="glossy-btn text-xs px-4 py-2 w-full sm:w-auto">
+                            [ POST TO GUESTBOOK 💋 ]
+                        </button>
+                    </form>
+
+                    <!-- Comments List -->
+                    <div id="guestbook-list" class="space-y-3 max-h-60 overflow-y-auto pr-2">
+                        <!-- Dynamic Comments Rendered Here -->
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="myspace-box p-4 leopard-bg text-center text-xs font-bold text-black space-y-1">
+            <p>MADE WITH BAD DECISIONS & TOO MUCH LIP GLOSS ♡ 2006-2026 RATE MY CRUSH</p>
+            <p class="text-[10px] text-zinc-900">NOT AFFILIATED WITH REAL GOVERNMENT NAMES OR ACTUAL DATING ADVICE.</p>
+        </footer>
+
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast">COPIED, BABE ♡</div>
+
+    <script>
+        // ==========================================
+        // 1. MALE NAMES DATABASE
+        // ==========================================
+        const MALE_NAMES = [
+            "Aarav", "Arjun", "Aditya", "Aryan", "Kabir", "Karan", "Rohan", "Rahul", "Yash", 
+            "Vivaan", "Ayaan", "Reyansh", "Dhruv", "Dev", "Ansh", "Ved", "Shaurya", "Rudra", 
+            "Ishaan", "Rishabh", "Varun", "Sameer", "Sahil", "Akash", "Harsh", "Manav", "Veer", 
+            "Krish", "Atharv", "Abhishek", "Siddharth", "Mohit", "Nikhil", "Aman", "Raj", 
+            "Arnav", "Vihaan", "Om", "Laksh", "Kunal", "Kartik", "Ayush", "Parth", "Armaan", 
+            "Zayn", "Rehan", "Ritvik", "Tanish", "Pranav", "Raghav", "Vansh", "Shivam", 
+            "Rajat", "Samar", "Akhil", "Neil", "Ryan", "Alex", "Daniel", "Jason", "Adam", 
+            "Ethan", "Noah", "Liam", "Lucas", "Brandon", "Tyler", "Chad", "Justin", "Kevin"
+        ];
+
+        // ==========================================
+        // 2. 100+ BITCHY Y2K VERDICTS & SUBTEXTS
+        // ==========================================
+        const VERDICTS_LIST = [
+            { v: "EW BITCH ARE U DOING COMMUNITY SERVICE?", s: "girl stand up right now" },
+            { v: "HE SHOULD BE CASTRATED.", s: "for the safety of the public" },
+            { v: "HE SOUNDS LIKE A BOTTOM.", s: "and not even a good one" },
+            { v: "GIRL STAND UP.", s: "your posture is slipping and so are your standards" },
+            { v: "ABSOLUTELY FUCKING NOT.", s: "delete his number and pray for forgiveness" },
+            { v: "DELETE HIS NUMBER.", s: "then throw your phone into a moving body of water" },
+            { v: "BLOCK HIM.", s: "on WhatsApp, Instagram, LinkedIn, and Venmo" },
+            { v: "WHY ARE YOU ATTRACTED TO THIS?", s: "is everything okay at home?" },
+            { v: "THIS IS EMBARRASSING FOR YOU.", s: "we are pretending we didn't hear this" },
+            { v: "HE SOUNDS UNEMPLOYED.", s: "his main hobby is 'looking at crypto graphs'" },
+            { v: "HE HAS PODCAST OPINIONS.", s: "he definitely buys 3-in-1 shampoo" },
+            { v: "HE DEFINITELY SAYS 'FEMALES.'", s: "huge red flag, run for the hills" },
+            { v: "HE OWNS ONE FAKE CHAIN.", s: "and wears it to sleep" },
+            { v: "HE'S SOMEONE'S WORST DECISION.", s: "don't let him be yours" },
+            { v: "GIRL WHAT THE FUCK.", s: "I literally have no words for this chaos" },
+            { v: "NOT THE GOVERNMENT NAME...", s: "this name carries 4 generations of emotional unavailability" },
+            { v: "HE SOUNDS LIKE HE ASKS FOR GAS MONEY.", s: "he will ask you to split a $4 coffee" },
+            { v: "HE'S GIVING SITUATIONSHIP.", s: "he will text you 'you up?' at 3:14 AM" },
+            { v: "HE'S GIVING MEDIOCRE.", s: "a bowl of unseasoned white rice" },
+            { v: "HE HAS ONE PERSONALITY TRAIT.", s: "and it's going to the gym once a month" },
+            { v: "HE PROBABLY HAS A VAPE.", s: "and calls it his 'lifeline'" },
+            { v: "HE HAS DIVORCED DAD ENERGY.", s: "at age twenty-two" },
+            { v: "HE SAYS 'I'M DIFFERENT.'", s: "spoiler alert: he is identically awful" },
+            { v: "HE IS NOT.", s: "whatever you think he is, he isn't" },
+            { v: "THE GIRLS ARE CONCERNED.", s: "we held an emergency intervention meeting" },
+            { v: "I DON'T LIKE HIM.", s: "and I haven't even met him" },
+            { v: "WE HAVE TO TALK.", s: "call me immediately, this is an emergency" },
+            { v: "THIS IS BETWEEN YOU AND GOD.", s: "because I cannot help you with this" },
+            { v: "GIRL RUN.", s: "put on sprint shoes and don't look back" },
+            { v: "PACK IT UP.", s: "circus is closed for the season" },
+            { v: "RESPECTFULLY, EW.", s: "with all due respect, absolutely not" },
+            { v: "YOU THOUGHT YOU ATE.", s: "but you left the whole plate full" },
+            { v: "THE NAME ALONE IS A RED FLAG.", s: "a giant glowing neon crimson banner" },
+            { v: "THIS IS YOUR CHARACTER DEVELOPMENT.", s: "a painful lesson you must endure" },
+            { v: "HE'S GIVING UNPAID INTERNSHIP.", s: "lots of labor, zero rewards" },
+            { v: "HE'S GIVING LINKEDIN.", s: "he probably posts 'thoughts?' under memes" },
+            { v: "HE HAS CRYPTO PHASE ENERGY.", s: "lost $40 on Dogecoin and won't shut up" },
+            { v: "HE CAN'T PARALLEL PARK.", s: "takes 14 tries and hits the curb" },
+            { v: "HE DEFINITELY LEAVES YOU ON DELIVERED.", s: "while actively posting on his story" },
+            { v: "HE'S GIVING 'MY EX WAS CRAZY.'", s: "translation: he drove her insane" },
+            { v: "HE'S GIVING FINANCE BRO.", s: "wears gilets in 30 degree heat" },
+            { v: "HE'S GIVING GYM BRO.", s: "smells like dry whey protein and ego" },
+            { v: "HE'S GIVING FAKE JORDANS.", s: "purchased off a suspicious site" },
+            { v: "HE'S GIVING ONE EARRING.", s: "thinks he's in a 90s boyband" },
+            { v: "HE'S GIVING 3AM TEXT.", s: "'u busy?' energy" },
+            { v: "HE'S GIVING BAD DECISION.", s: "like a home haircut at midnight" },
+            { v: "HE'S GIVING GROUP PROJECT.", s: "you do all the work, he takes credit" },
+            { v: "HE'S GIVING WET SOCK.", s: "soggy, uncomfortable, disappointing" },
+            { v: "HE'S GIVING LOW BATTERY.", s: "1% remaining and brightness at max" },
+            { v: "HE'S GIVING UNREAD EMAIL.", s: "spam folder tier" },
+            { v: "I'M SO SORRY.", s: "sending thoughts and prayers to your taste in men" },
+            { v: "NO.", s: "just no" },
+            { v: "WHY IS HIS NAME LIKE THAT?", s: "sounds like a villain in a low-budget soap opera" },
+            { v: "I'M CALLING YOUR MOTHER.", s: "she needs to know what you're up to" },
+            { v: "YOU NEED BETTER FRIENDS.", s: "because whoever let you entertain this lied to you" },
+            { v: "HE HAS RESTRAINING-ORDER ENERGY.", s: "keeps double texting after 4 days" },
+            { v: "NOT EVEN PRETTY ENOUGH TO BE THIS ANNOYING.", s: "audacity over 9000" },
+            { v: "HE HAS THE AUDACITY BUILT IN.", s: "factory setting: maximum arrogance" },
+            { v: "HE LOOKS GOOD IN THEORY.", s: "in practice? disastrous" },
+            { v: "THIS MAN HAS LORE.", s: "and none of it is clean" },
+            { v: "HE'S DEFINITELY SOMEONE'S EX.", s: "and she celebrated when they broke up" },
+            { v: "HE'S NOT EVEN YOUR TYPE. YOU'RE JUST BORED.", s: "go drink some water and take a nap" },
+            { v: "YOU'RE ABOUT TO LEARN A LESSON.", s: "and it's not gonna be on the test" },
+            { v: "DELETE THE CRUSH.", s: "purge it from your memory banks" },
+            { v: "WE'RE NOT DOING THIS.", s: "closing this tab for your own safety" },
+            { v: "BE SERIOUS.", s: "are we being pranked right now?" },
+            { v: "WHY HIM?", s: "out of all 4 billion men on planet earth?" },
+            { v: "NO BABE.", s: "just absolutely not" },
+            { v: "UNMATCH.", s: "before he asks for your Snapchat" },
+            { v: "HE'S A CHARACTER-BUILDING EXPERIENCE.", s: "you will write a tragic song about this" },
+            { v: "HE HAS 4K FOLLOWERS AND NO PERSONALITY.", s: "follows 3,999 instagram models" },
+            { v: "HE'S GIVING THIRST TRAP COMMENT SECTION.", s: "leaves '🔥' under every post" },
+            { v: "HE'S GIVING BOYS' HOSTEL.", s: "room smells like Axe Body Spray and regret" },
+            { v: "HE'S GIVING COACHING CENTER.", s: "sits in the back row asking dumb questions" },
+            { v: "HE'S GIVING MUMMA'S BOY BUT NOT IN A CUTE WAY.", s: "expects you to fold his laundry" },
+            { v: "HE'S GIVING AUTO-CORRECT.", s: "always messing things up when you need him" },
+            { v: "HE'S GIVING UNFINISHED ASSIGNMENT.", s: "submitted at 11:59 PM with half effort" },
+            { v: "HE'S GIVING 'SORRY I FELL ASLEEP.'", s: "at 8:30 PM on a Friday" },
+            { v: "HE'S GIVING COMMENT SECTION ARGUMENT.", s: "uses 'u mad bro?' in 2026" },
+            { v: "HE'S GIVING SUSPICIOUSLY CONFIDENT.", s: "zero foundation for that self-esteem" },
+            { v: "HE'S GIVING BARGAIN BIN HOT.", s: " clearance section handsome" },
+            { v: "HE'S GIVING HOT BUT ANNOYING.", s: "mute button required" }
+        ];
+
+        // RARE POSITIVE VERDICTS (~1% chance)
+        const RARE_POSITIVE_VERDICTS = [
+            { v: "RAW.", s: "girl you knew what you were doing" },
+            { v: "OH HE'S FUCKING FINE.", s: "ok wait... I actually approve" },
+            { v: "WAIT. I SEE IT.", s: "you might have actually found a good one" },
+            { v: "I FEAR HE'S HOT.", s: "unfortunate for us haters, but congrats" },
+            { v: "UNFORTUNATELY I WOULD.", s: "keep him hidden from the group chat" },
+            { v: "DON'T FUMBLE THIS ONE.", s: "this is a rare limited-edition pull" },
+            { v: "FINE. KEEP HIM.", s: "you got permission from Cherry" },
+            { v: "OKAY YOU ATE.", s: "pass me his handsome single brother" }
+        ];
+
+        // PREDETERMINED VERDICTS FOR KNOWN NAMES
+        const KNOWN_NAME_VERDICTS = {
+            "KABIR": { score: "94%", v: "RAW.", s: "girl you knew what you were doing" },
+            "RAHUL": { score: "12%", v: "EW BITCH ARE U DOING COMMUNITY SERVICE?", s: "girl stand up" },
+            "KARAN": { score: "23%", v: "HE SHOULD BE CASTRATED.", s: "for public wellness" },
+            "ARJUN": { score: "87%", v: "HE SOUNDS LIKE A BOTTOM.", s: "unapologetically" },
+            "ROHAN": { score: "15%", v: "HE HAS PODCAST OPINIONS.", s: "buys fake crypto" },
+            "CHAD":  { score: "05%", v: "HE PROBABLY HAS A VAPE.", s: "and calls women 'bro'" }
+        };
+
+        // FAKE LOADING TEXT MESSAGES
+        const LOADING_MESSAGES = [
+            "checking the archives...",
+            "asking the girls...",
+            "girl hold on...",
+            "looking at the government name...",
+            "oh no...",
+            "this is not looking good...",
+            "consulting the group chat...",
+            "checking his Spotify wrapped..."
+        ];
+
+        // ==========================================
+        // 3. SOUND SYNTHESIZER (Y2K Retro Web Audio)
+        // ==========================================
+        let audioCtx = null;
+
+        function initAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+        }
+
+        function playCuteSound() {
+            try {
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(587.33, audioCtx.currentTime); // D5
+                osc.frequency.exponentialRampToValueAtTime(880, audioCtx.currentTime + 0.15); // A5
+                gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.15);
+            } catch (e) {
+                // Audio fallback silence
+            }
+        }
+
+        // Fake Music Beat Player Synth Loop
+        let isPlayingMusic = false;
+        let musicInterval = null;
+
+        function toggleMusic() {
+            initAudio();
+            const btn = document.getElementById('play-btn');
+            if (isPlayingMusic) {
+                clearInterval(musicInterval);
+                isPlayingMusic = false;
+                btn.innerText = "▶ PLAY BEAT";
+            } else {
+                isPlayingMusic = true;
+                btn.innerText = "⏸ PAUSE BEAT";
+                let step = 0;
+                musicInterval = setInterval(() => {
+                    if (!isPlayingMusic) return;
+                    try {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'triangle';
+                        const freqs = [220, 293.66, 329.63, 440];
+                        osc.frequency.setValueAtTime(freqs[step % freqs.length], audioCtx.currentTime);
+                        gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+                        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.1);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start();
+                        osc.stop(audioCtx.currentTime + 0.1);
+                        step++;
+                    } catch(e){}
+                }, 250);
+            }
+        }
+
+        // ==========================================
+        // 4. DETERMINISTIC HASH FOR UNKNOWN NAMES
+        // ==========================================
+        function hashName(name) {
+            let hash = 0;
+            const str = name.trim().toUpperCase();
+            for (let i = 0; i < str.length; i++) {
+                hash = str.charCodeAt(i) + ((hash << 5) - hash);
+            }
+            return Math.abs(hash);
+        }
+
+        function getVerdictForName(rawName) {
+            const cleanName = rawName.trim().toUpperCase();
+
+            // Check predetermined map first
+            if (KNOWN_NAME_VERDICTS[cleanName]) {
+                return KNOWN_NAME_VERDICTS[cleanName];
+            }
+
+            const hash = hashName(cleanName);
+
+            // 1% Chance rare positive
+            if (hash % 100 === 0) {
+                const item = RARE_POSITIVE_VERDICTS[hash % RARE_POSITIVE_VERDICTS.length];
+                const scoreNum = 90 + (hash % 10);
+                return {
+                    score: scoreNum + "%",
+                    v: item.v,
+                    s: item.s
+                };
+            }
+
+            // Standard toxic roast (99% probability)
+            const item = VERDICTS_LIST[hash % VERDICTS_LIST.length];
+            const scoreNum = (hash % 65) + 3; // Low score 3% to 68%
+            return {
+                score: (scoreNum < 10 ? "0" : "") + scoreNum + "%",
+                v: item.v,
+                s: item.s
+            };
+        }
+
+        // ==========================================
+        // 5. CORE RATING INTERACTION & ANIMATION
+        // ==========================================
+        let currentResultText = "";
+
+        function rateCrush() {
+            playCuteSound();
+            const input = document.getElementById('crush-name-input');
+            const name = input.value.trim();
+
+            if (!name) {
+                showToast("ENTER A NAME FIRST, BABE! 💋");
+                return;
+            }
+
+            const inputSec = document.getElementById('input-section');
+            const loadingSec = document.getElementById('loading-section');
+            const resultSec = document.getElementById('result-section');
+            const loadingText = document.getElementById('loading-text');
+            const loadingBar = document.getElementById('loading-bar');
+
+            // Switch to Loading view
+            inputSec.classList.add('hidden');
+            resultSec.classList.add('hidden');
+            loadingSec.classList.remove('hidden');
+
+            // Animate fake loading bar & text
+            let msgIndex = 0;
+            loadingText.innerText = LOADING_MESSAGES[Math.floor(Math.random() * LOADING_MESSAGES.length)];
+            loadingBar.style.width = '0%';
+
+            setTimeout(() => { loadingBar.style.width = '50%'; }, 200);
+            setTimeout(() => { 
+                loadingText.innerText = "this is not looking good...";
+                loadingBar.style.width = '100%'; 
+            }, 600);
+
+            // Complete loading in 1 second
+            setTimeout(() => {
+                loadingSec.classList.add('hidden');
+                
+                // Get Verdict
+                const verdictObj = getVerdictForName(name);
+
+                document.getElementById('result-name').innerText = name.toUpperCase();
+                document.getElementById('result-percentage').innerText = verdictObj.score;
+                document.getElementById('result-verdict').innerText = verdictObj.v;
+                document.getElementById('result-subtext').innerText = verdictObj.s;
+
+                currentResultText = `♡ RATE MY CRUSH ♡\n\n${name.toUpperCase()}\n${verdictObj.score}\n\n${verdictObj.v}\n${verdictObj.s}`;
+
+                resultSec.classList.remove('hidden');
+            }, 1100);
+        }
+
+        function giveRandomMan() {
+            playCuteSound();
+            const randomName = MALE_NAMES[Math.floor(Math.random() * MALE_NAMES.length)];
+            document.getElementById('crush-name-input').value = randomName;
+            rateCrush();
+        }
+
+        function resetApp() {
+            playCuteSound();
+            document.getElementById('crush-name-input').value = "";
+            document.getElementById('result-section').classList.add('hidden');
+            document.getElementById('input-section').classList.remove('hidden');
+        }
+
+        // ==========================================
+        // 6. COPY RESULT TO CLIPBOARD
+        // ==========================================
+        function copyResult() {
+            playCuteSound();
+            if (!currentResultText) return;
+
+            // Use fallback textarea for iframe clipboard reliability
+            const dummy = document.createElement("textarea");
+            document.body.appendChild(dummy);
+            dummy.value = currentResultText;
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+
+            showToast("COPIED, BABE ♡");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.innerText = msg;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2500);
+        }
+
+        // ==========================================
+        // 7. MYSPACE GUESTBOOK LOCALSTORAGE LOGIC
+        // ==========================================
+        const DEFAULT_COMMENTS = [
+            { name: "b4by_girl_99", comment: "mine got 12% i'm crying 😭" },
+            { name: "x3_stacy_x3", comment: "HE GOT RAW???? I knew Kabir was hot" },
+            { name: "lipgloss_princess", comment: "entered my ex and got scared at how accurate this is" },
+            { name: "cherry_fan", comment: "this site told me to block my boyfriend and I did 💅" }
+        ];
+
+        function loadGuestbook() {
+            const saved = localStorage.getItem('rmc_guestbook');
+            const comments = saved ? JSON.parse(saved) : DEFAULT_COMMENTS;
+            const container = document.getElementById('guestbook-list');
+            container.innerHTML = "";
+
+            comments.forEach(item => {
+                const div = document.createElement('div');
+                div.className = "bg-black border border-pink-500/30 p-2 text-xs flex flex-col gap-1";
+                
+                // Sanitize string output
+                const safeName = item.name.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+                const safeComment = item.comment.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+                div.innerHTML = `<span class="text-pink-400 font-bold">♡ ${safeName}:</span> <span class="text-white font-mono">${safeComment}</span>`;
+                container.appendChild(div);
+            });
+        }
+
+        function addGuestbookComment(e) {
+            e.preventDefault();
+            playCuteSound();
+            const nameInput = document.getElementById('gb-name');
+            const commentInput = document.getElementById('gb-comment');
+
+            const name = nameInput.value.trim();
+            const comment = commentInput.value.trim();
+
+            if (!name || !comment) return;
+
+            const saved = localStorage.getItem('rmc_guestbook');
+            const comments = saved ? JSON.parse(saved) : [...DEFAULT_COMMENTS];
+
+            comments.unshift({ name, comment });
+            if (comments.length > 20) comments.pop(); // Keep recent 20
+
+            localStorage.setItem('rmc_guestbook', JSON.stringify(comments));
+            
+            nameInput.value = "";
+            commentInput.value = "";
+
+            loadGuestbook();
+            showToast("COMMENT POSTED, QUEEN ♡");
+        }
+
+        // ==========================================
+        // 8. GLITTER CANVAS SPARKLE PARTICLES
+        // ==========================================
+        function initGlitterCanvas() {
+            const canvas = document.getElementById('glitter-canvas');
+            const ctx = canvas.getContext('2d');
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+
+            window.addEventListener('resize', () => {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            });
+
+            const particles = [];
+            const particleCount = 45;
+
+            for (let i = 0; i < particleCount; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    size: Math.random() * 3 + 1,
+                    alpha: Math.random(),
+                    speedAlpha: Math.random() * 0.03 + 0.01,
+                    color: Math.random() > 0.3 ? '#ffffff' : '#ff007f'
+                });
+            }
+
+            function animateGlitter() {
+                ctx.clearRect(0, 0, width, height);
+
+                particles.forEach(p => {
+                    p.alpha += p.speedAlpha;
+                    if (p.alpha > 1 || p.alpha < 0) {
+                        p.speedAlpha = -p.speedAlpha;
+                    }
+
+                    ctx.save();
+                    ctx.globalAlpha = Math.max(0, p.alpha);
+                    ctx.fillStyle = p.color;
+                    ctx.beginPath();
+                    // Render diamond shape sparkle
+                    ctx.moveTo(p.x, p.y - p.size * 2);
+                    ctx.lineTo(p.x + p.size, p.y);
+                    ctx.lineTo(p.x, p.y + p.size * 2);
+                    ctx.lineTo(p.x - p.size, p.y);
+                    ctx.closePath();
+                    ctx.fill();
+                    ctx.restore();
+                });
+
+                requestAnimationFrame(animateGlitter);
+            }
+
+            animateGlitter();
+        }
+
+        // Initialize on load
+        window.onload = function() {
+            loadGuestbook();
+            initGlitterCanvas();
+        };
+    </script>
+</body>
+</html>
